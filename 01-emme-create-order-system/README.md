@@ -16,7 +16,6 @@ Aplikasi pemesanan layanan custom ilustrasi tradisional.
 - JavaScript
 
 ## Dokumentasi
-Screenshot dan dokumentasi proyek akan ditambahkan di folder ini.
 ### Tampilan Formulir Pemesanan
 [![Formulir Pemesanan](order-form.png)](https://github.com/naafilyumnaa24-svg/naafil-portfolio/blob/main/01-emme-create-order-system/order-form.png)
 
